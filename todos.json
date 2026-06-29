@@ -1,0 +1,29 @@
+[
+  {
+    "id": "1a2b3c4d-0001-0001-0001-000000000001",
+    "title": "Review the Q3 product roadmap",
+    "description": "Go through the latest roadmap doc and add comments on sections that need clarification before the team sync.",
+    "completed": false,
+    "priority": "high",
+    "dueDate": "2026-06-25",
+    "createdAt": "2026-06-20T10:00:00.000Z"
+  },
+  {
+    "id": "1a2b3c4d-0001-0001-0001-000000000002",
+    "title": "Update onboarding documentation",
+    "description": "Refresh the new-hire guide with the latest tooling and workflows.",
+    "completed": true,
+    "priority": "medium",
+    "dueDate": "2026-06-20",
+    "createdAt": "2026-06-15T10:00:00.000Z"
+  },
+  {
+    "id": "1a2b3c4d-0001-0001-0001-000000000003",
+    "title": "Need to Do ZipTrrip Assignments",
+    "description": "",
+    "completed": false,
+    "priority": "high",
+    "dueDate": "2026-06-29",
+    "createdAt": "2026-06-29T10:00:00.000Z"
+  }
+]
